@@ -64,5 +64,134 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Cassette Game Finder is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://cassette.gg/
+Cassette Game Finder provides a web platform where users can play retro-style games directly in their browsers without downloading or installing anything. The service hosts a curated library of games and also offers developers tools to publish their own games to the Cassette platform via simple agent integration. It emphasizes instant access, community sharing, and easy discovery of classic and indie titles, aiming to preserve gaming heritage while enabling modern web experiences.
+
+**Areas:** Company · Gaming · WebPlatform · RetroGames · Community
+
+## Cassette Game Finder on APIs.io
+
+Everything profiled for Cassette Game Finder is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cassette-gg/](https://apis.io/providers/cassette-gg/)** — or go straight to one of the APIs or properties below.
+
+### APIs (16)
+
+- [Cassette Game Finder Accounts API](https://apis.io/apis/cassette-gg/cassette-gg-accounts-api/) — The accounts API from Cassette Game Finder, for accounts.
+- [Cassette Game Finder Admin API](https://apis.io/apis/cassette-gg/cassette-gg-admin-api/) — The admin API from Cassette Game Finder, for admin.
+- [Cassette Game Finder Bug Reports API](https://apis.io/apis/cassette-gg/cassette-gg-bug-reports-api/) — The bug-reports API from Cassette Game Finder, for bug-reports.
+- [Cassette Game Finder Catalog API](https://apis.io/apis/cassette-gg/cassette-gg-catalog-api/) — The catalog API from Cassette Game Finder, for catalog.
+- [Cassette Game Finder Community API](https://apis.io/apis/cassette-gg/cassette-gg-community-api/) — The community API from Cassette Game Finder, for community.
+- [Cassette Game Finder Core API](https://apis.io/apis/cassette-gg/cassette-gg-core-api/) — The core API from Cassette Game Finder, for core.
+- [Cassette Game Finder Feedback API](https://apis.io/apis/cassette-gg/cassette-gg-feedback-api/) — The feedback API from Cassette Game Finder, for feedback.
+- [Cassette Game Finder Game Services API](https://apis.io/apis/cassette-gg/cassette-gg-game-services-api/) — The game-services API from Cassette Game Finder, for game-services.
+- [Cassette Game Finder Health API](https://apis.io/apis/cassette-gg/cassette-gg-health-api/) — The health API from Cassette Game Finder, for health.
+- [Cassette Game Finder Host API](https://apis.io/apis/cassette-gg/cassette-gg-host-api/) — The host API from Cassette Game Finder, for host.
+- [Cassette Game Finder MCP OAUTH API](https://apis.io/apis/cassette-gg/cassette-gg-mcp-oauth-api/) — The mcp-oauth API from Cassette Game Finder, for mcp-oauth.
+- [Cassette Game Finder MCP Publish API](https://apis.io/apis/cassette-gg/cassette-gg-mcp-publish-api/) — The mcp-publish API from Cassette Game Finder, for mcp-publish.
+- [Cassette Game Finder Pay API](https://apis.io/apis/cassette-gg/cassette-gg-pay-api/) — The pay API from Cassette Game Finder, for pay.
+- [Cassette Game Finder Reviews API](https://apis.io/apis/cassette-gg/cassette-gg-reviews-api/) — The reviews API from Cassette Game Finder, for reviews.
+- [Cassette Game Finder Stats API](https://apis.io/apis/cassette-gg/cassette-gg-stats-api/) — The stats API from Cassette Game Finder, for stats.
+- [Cassette Game Finder Storage API](https://apis.io/apis/cassette-gg/cassette-gg-storage-api/) — The storage API from Cassette Game Finder, for storage.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Cassette Game Finder Agentic Access](https://apis.io/agentic-access/cassette-gg/cassette-gg-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Cassette Game Finder API Rules](https://apis.io/rules/cassette-gg/cassette-gg-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Cassette Game Finder Domain Security](https://apis.io/security/cassette-gg/cassette-gg-domain-security/)
+- [Cassette Game Finder Vulnerability Disclosure](https://apis.io/security/cassette-gg/cassette-gg-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://cassette.gg/)
+- [Documentation](https://cassette.gg/index.md)
+- [Getting started](https://cassette.gg/agents/guide.md)
+- [API reference](https://cassette.gg/openapi.json)
+- [Support](https://cassette.gg/agents/find-a-game.md)
+- [Blog](https://cassette.gg/blog)
+- [Security](https://cassette.gg/terms#8-rules)
+- [Terms of service](https://cassette.gg/terms)
+- [Privacy policy](https://cassette.gg/privacy)
+
+## API Evangelist rating
+
+**Kin Score 42.6** — developing · rubric 0.43.0 · scored 2026-12-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 83.9 |
+| Contract quality | 39.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 41.2 |
+| Access clarity | 17.0 |
+
+**Agent readiness 39.8** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 28.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cassette-gg/](https://apis.io/providers/cassette-gg/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Cassette Game Finder: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/cassette-gg/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
